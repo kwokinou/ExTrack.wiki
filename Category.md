@@ -6,6 +6,8 @@ to include a Category object in a class, first import it from its library:
 
 Category objects have an id parameter for use in the database, and a String attribute to store the category name.
 
+### Constructors
+
 There are three constructors for instantiating Category objects
 
     public Category() 
