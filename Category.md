@@ -1,4 +1,4 @@
-The Category Class
+The Category Class is a model for creating, utilizing, and storing category data in the application.  It is also used to interact more seamlessly with the database.
 
 to include a Category object in a class, first import it from its library:
 
