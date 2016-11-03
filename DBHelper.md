@@ -1,5 +1,3 @@
-#DBHelper()
-
 DBHelper is a class which allows for the execution of predefined SQL statements using java method calls.
 
 To use DBHelper in a class or method, first import it 
