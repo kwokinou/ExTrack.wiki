@@ -2,7 +2,11 @@
 
 DBHelper is a class which allows for the execution of predefined SQL statements using java method calls.
 
-To use DBHelper in a class or method, instantiate it with its constructor:
+To use DBHelper in a class or method, first import it 
+
+    import umbf16cs443.extrack.db.DBHelper
+
+then instantiate it with its constructor:
 
     public DBHelper(Context context)
 
