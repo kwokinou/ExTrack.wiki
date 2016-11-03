@@ -21,3 +21,25 @@ Generates a Category object based on a string name.
 Generates a Category object with it's database id and String value.  This is primarily for returning data from the database for DBHelper.
 
 ### Methods
+
+The Category methods are pretty straight forward:
+
+    public int getId()
+
+Returns the id of this Category in the Database.  Takes no arguments.
+
+    public void setId(int id)
+
+Resets the id of the Category item.  This might not be necessary.  Takes an int as an argument.
+
+    public String getCatName()
+
+Returns the string representation of the Category object.  Takes no arguments.
+
+    public void setCatName(String catName)
+
+Sets the name of a Category object.  Takes a String as an argument.
+
+    public String toString()
+
+Probably a superfluous method.
