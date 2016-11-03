@@ -2,7 +2,7 @@
 
 DBHelper is a class which allows for the execution of predefined SQL statements using java method calls.
 
-To use DBHelper in a class or method, instantiate it its constructor:
+To use DBHelper in a class or method, instantiate it with its constructor:
 
     public DBHelper(Context context)
 
@@ -17,26 +17,27 @@ DBHelper maps model objects to the database and performs writes, reads, adds, de
 
    public void addCategory(Category category)
 
+Inserts a Category into the database.  Takes a Category object as an argument.
    
     public Category fetchCategory(int id)
 
-Returns a Category object from the database.  Takes the id of the Category as a parameter
+Returns a Category object from the database.  Takes the id of the Category as an argument.
 
     public List<Category> getAllCategories()
 
-Returns a List object containing all of the Categories in the database.  Does not take parameters
+Returns a List object containing all of the Categories in the database.  Does not take arguments.
 
     public int getCategoriesCount()
  
-Returns an integer value equal to the number of Categories in the database.  Takes no parameters.
+Returns an integer value equal to the number of Categories in the database.  Does not take arguments.
 
     public int updateCategory(Category category)
 
-Updates the corresponding Category in the database based on changes to a Category object in memory.  Takes the category object as a parameter.
+Updates the corresponding Category in the database based on changes to a Category object in memory.  Takes the category object as an argument.
 
     public void deleteCategory(Category category)
 
-Deletes a Category in the database corresponding to a Category object in memory.
+Deletes a Category in the database corresponding to a Category object in memory.  Takes a category as an argument.
 
 
 ## Expenses
