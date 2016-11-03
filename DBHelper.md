@@ -42,7 +42,10 @@ Updates the corresponding Category in the database based on changes to a Categor
 Deletes a Category in the database corresponding to a Category object in memory.  Takes a category as an argument.
 
 
-## Expenses
-
 ## Reports
 
+Check back later when this is done.
+
+## Expenses
+
+Check back even later when this is done.
